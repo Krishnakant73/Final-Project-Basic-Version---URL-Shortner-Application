@@ -1,0 +1,97 @@
+/* Full page background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeInBody 1s ease-in-out;
+}
+
+/* Smooth page animation */
+@keyframes fadeInBody {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Main card style */
+.card {
+    border: none;
+    border-radius: 20px;
+    animation: slideUp 0.8s ease;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+/* Card animation */
+@keyframes slideUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Heading */
+h2 {
+    font-weight: 700;
+    color: #333;
+}
+
+/* Input field */
+.form-control {
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.4);
+}
+
+/* Buttons */
+.btn {
+    border-radius: 12px;
+    padding: 10px 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* History page table */
+table {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.table th {
+    background-color: #667eea;
+    color: white;
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+/* Short URL link */
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
